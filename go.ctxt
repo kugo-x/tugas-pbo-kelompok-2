@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=go
+comment0.text=\r\n\ Act\ -\ do\ whatever\ the\ go\ wants\ to\ do.\ This\ method\ is\ called\ whenever\r\n\ the\ 'Act'\ or\ 'Run'\ button\ gets\ pressed\ in\ the\ environment\ \ //\ (World,\ Actor,\ GreenfootImage,\ Greenfoot\ and\ MouseInfo)\r\n\r\n/**\r\n\ Tombol\ "Go"\ \u2013\ berpindah\ dari\ layar\ HowPlay\ ke\ MyWorld\ (game\ utama).\r\n
+comment1.params=howWorld
+comment1.target=go(HowPlay)
+comment2.params=
+comment2.target=void\ onClick()
+numComments=3

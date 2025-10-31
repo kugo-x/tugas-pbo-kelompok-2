@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Monster3
+comment0.text=\r\n\ Versi\ upgrade\ dari\ Monster1\ dengan\ animasi\ lengkap\ dan\ gerakan\ baru.\r\n
+comment1.params=
+comment1.target=Monster3()
+comment1.text=\r\n\ Constructor\ Monster1\:\ Memuat\ SEMUA\ aset\ gambar.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Otak\ utama\ dari\ Monster1.\r\n
+comment3.params=damage
+comment3.target=void\ takeDamage(int)
+comment3.text=\r\n\ \uD83D\uDCA5\ Method\ WAJIB\ untuk\ memenuhi\ kontrak\ 'Monster'.\r\n\ Ini\ dipanggil\ oleh\ peluru\ AoE\ (peluruTower2).\r\n
+comment4.params=
+comment4.target=void\ bergerakSesuaiJalur()
+comment4.text=\r\n\ \uD83D\uDEB6\u200D\u2642\uFE0F\ Logika\ gerakan\ BARU\ (menggunakan\ setLocation).\r\n
+comment5.params=
+comment5.target=void\ animateIdle()
+comment5.text=\r\n\ \uD83C\uDFA8\ Memutar\ animasi\ jalan/idle.\r\n
+comment6.params=
+comment6.target=void\ animateDying()
+comment6.text=\r\n\ \uD83D\uDC80\ Memutar\ animasi\ mati\ lalu\ menghapus\ objek.\r\n
+comment7.params=
+comment7.target=void\ sampaiUjung()
+comment7.text=\r\n\ Logika\ jika\ monster\ sampai\ di\ ujung\ jalur.\r\n
+numComments=8

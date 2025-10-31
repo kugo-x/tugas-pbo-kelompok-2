@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Pohon1
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ pohon\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=Pohon1()
+comment1.text=\r\n\ Constructor\ untuk\ kelas\ Pohon.\r\n\ Di\ sini\ kita\ memuat\ semua\ gambar\ animasi\ pohon.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Method\ act()\ -\ Dipanggil\ Greenfoot\ setiap\ saat.\r\n\ Di\ sini\ kita\ hanya\ memanggil\ method\ animasi.\r\n
+comment3.params=
+comment3.target=void\ animate()
+comment3.text=\r\n\ Method\ khusus\ untuk\ menjalankan\ animasi\ pohon.\r\n
+numComments=4

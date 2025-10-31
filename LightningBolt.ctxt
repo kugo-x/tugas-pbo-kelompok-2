@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=LightningBolt
+comment0.text=\r\n\ Efek\ visual\ petir.\ Muncul,\ melukai\ monster\ di\ bawahnya,\r\n\ memutar\ animasi,\ lalu\ menghilang.\r\n
+comment1.params=
+comment1.target=LightningBolt()
+comment1.text=\r\n\ Constructor\:\ Muat\ semua\ gambar\ animasi\ petir.\r\n
+comment2.params=w
+comment2.target=void\ addedToWorld(greenfoot.World)
+comment2.text=\r\n\ Dipanggil\ Greenfoot\ saat\ objek\ ini\ ditambahkan\ ke\ dunia.\r\n\ Ini\ adalah\ tempat\ kita\ melukai\ monster.\r\n
+comment3.params=
+comment3.target=void\ act()
+comment3.text=\r\n\ Method\ Act\ -\ putar\ animasi.\r\n
+numComments=4

@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=Tower3
+comment0.text=\r\n\ Tower\ yang\ memanggil\ petir\ dari\ langit\ ke\ 3\ monster.\r\n
+comment1.params=
+comment1.target=Tower3()
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Method\ Act\ -\ panggil\ method\ untuk\ deteksi\ musuh.\r\n
+comment3.params=
+comment3.target=void\ deteksiMusuh()
+comment3.text=\r\n\ Cari\ musuh,\ jika\ ada\ dan\ cooldown\ siap,\ panggil\ petir.\r\n
+comment4.params=
+comment4.target=void\ animateIdle()
+comment5.params=
+comment5.target=void\ animateCasting()
+comment6.params=
+comment6.target=void\ cekKlik()
+numComments=7

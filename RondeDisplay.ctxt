@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=RondeDisplay
+comment0.text=\r\n\ Menampilkan\ ronde\ permainan\ saat\ ini,\ yang\ bertambah\ setiap\ 1\ menit.\r\n
+comment1.params=
+comment1.target=RondeDisplay()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ updateImage()
+comment3.text=\r\n\ Perbarui\ gambar\ untuk\ menunjukkan\ ronde\ saat\ ini.\r\n
+numComments=4
